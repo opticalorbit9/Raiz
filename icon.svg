@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0.1" x2="1" y2="0.9">
+      <stop offset="0%" stop-color="#1d6bf3"/>
+      <stop offset="52%" stop-color="#5346f4"/>
+      <stop offset="100%" stop-color="#8b2cf5"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="greenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="boardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+    <linearGradient id="sweaterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5b7396"/>
+      <stop offset="100%" stop-color="#3c4f6e"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffdec7"/>
+      <stop offset="100%" stop-color="#f7bfa0"/>
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c4d32"/>
+      <stop offset="100%" stop-color="#4e2e1d"/>
+    </linearGradient>
+    <clipPath id="squircleClip">
+      <rect x="0" y="0" width="256" height="256" rx="58"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircleClip)">
+    <!-- خلفية Squircle متدرجة -->
+    <rect width="256" height="256" rx="58" fill="url(#bgGrad)"/>
+    <circle cx="210" cy="40" r="76" fill="#ffffff" opacity="0.08"/>
+    <circle cx="36" cy="216" r="68" fill="#38bdf8" opacity="0.14"/>
+
+    <!-- علامة + الذهبية اللامعة -->
+    <g transform="translate(60, 32)">
+      <rect x="11" y="2" width="11" height="32" rx="5.5" fill="#78350f" opacity="0.28"/>
+      <rect x="0" y="13" width="33" height="11" rx="5.5" fill="#78350f" opacity="0.28"/>
+      <rect x="11" y="0" width="11" height="32" rx="5.5" fill="url(#goldGrad)"/>
+      <rect x="0" y="10.5" width="33" height="11" rx="5.5" fill="url(#goldGrad)"/>
+      <rect x="14" y="3" width="3" height="10" rx="1.5" fill="#fef9c3" opacity="0.85"/>
+    </g>
+
+    <!-- كلمة رَائِز بخط عربي عريض مع فتحة فوق الراء -->
+    <text x="150" y="72" font-family="system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif" font-size="52" font-weight="900" fill="#1e1b4b" opacity="0.22" text-anchor="middle" direction="rtl">رَائِز</text>
+    <text x="150" y="69" font-family="system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif" font-size="52" font-weight="900" fill="#ffffff" text-anchor="middle" direction="rtl">رَائِز</text>
+
+    <!-- فقاعة النجوم الصغيرة -->
+    <g transform="translate(46, 86)">
+      <rect x="0" y="0" width="46" height="16" rx="8" fill="#ffffff" opacity="0.96"/>
+      <polygon points="18,15 23,20 28,15" fill="#ffffff" opacity="0.96"/>
+      <polygon points="11,3.5 12.6,6.8 16.2,7.3 13.6,9.8 14.2,13.4 11,11.7 7.8,13.4 8.4,9.8 5.8,7.3 9.4,6.8" fill="#fbbf24"/>
+      <polygon points="23,3.5 24.6,6.8 28.2,7.3 25.6,9.8 26.2,13.4 23,11.7 19.8,13.4 20.4,9.8 17.8,7.3 21.4,6.8" fill="#fbbf24"/>
+      <polygon points="35,3.5 36.6,6.8 40.2,7.3 37.6,9.8 38.2,13.4 35,11.7 31.8,13.4 32.4,9.8 29.8,7.3 33.4,6.8" fill="#cbd5e1"/>
+    </g>
+
+    <!-- المؤقتان الرقميان الصغيران (أزرق وأخضر) -->
+    <rect x="44" y="109" width="32" height="15" rx="5" fill="#2563eb" stroke="#93c5fd" stroke-width="1.4"/>
+    <text x="60" y="119.5" font-family="monospace, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">0:10</text>
+    <rect x="81" y="109" width="32" height="15" rx="5" fill="#16a34a" stroke="#86efac" stroke-width="1.4"/>
+    <text x="97" y="119.5" font-family="monospace, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">0:00</text>
+
+    <!-- وهج أخضر جانبي خلف لوحة التقييم -->
+    <path d="M24 148 Q24 134 38 134 L144 134 L170 236 L146 250 L44 218 Q24 212 24 192 Z" fill="url(#greenGlow)" opacity="0.92"/>
+
+    <!-- لوحة التقييم البيضاء بإطار رمادي داكن -->
+    <rect x="33" y="131" width="138" height="86" rx="14" fill="#475569"/>
+    <rect x="40" y="138" width="124" height="72" rx="10" fill="url(#boardGrad)"/>
+
+    <!-- دائرتان خضراوان بعلامة صح بيضاء -->
+    <circle cx="66" cy="158" r="13.5" fill="#16a34a"/>
+    <path d="M60 158.5 L64.2 162.8 L72.5 153.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="98" cy="158" r="13.5" fill="#16a34a"/>
+    <path d="M92 158.5 L96.2 162.8 L104.5 153.5" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- أشرطة صغيرة داخل اللوحة -->
+    <rect x="119" y="148" width="34" height="5" rx="2.5" fill="#94a3b8"/>
+    <rect x="119" y="158" width="38" height="5" rx="2.5" fill="#cbd5e1"/>
+    <rect x="119" y="168" width="30" height="5" rx="2.5" fill="#cbd5e1"/>
+
+    <!-- صفّان صغيران مع علامتي صح -->
+    <circle cx="54" cy="180" r="4" fill="#16a34a"/>
+    <path d="M52.3 180 L53.6 181.4 L56 178.7" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="62" y="177.5" width="32" height="4.5" rx="2.2" fill="#cbd5e1"/>
+    <circle cx="54" cy="189.5" r="4" fill="#16a34a"/>
+    <path d="M52.3 189.5 L53.6 190.9 L56 188.2" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="62" y="187" width="32" height="4.5" rx="2.2" fill="#cbd5e1"/>
+
+    <!-- شارة 10/10 الخضراء -->
+    <rect x="50" y="196" width="46" height="14" rx="7" fill="#16a34a"/>
+    <text x="73" y="206.3" font-family="system-ui, sans-serif" font-size="10.2" font-weight="900" fill="#ffffff" text-anchor="middle">10/10</text>
+
+    <!-- أشرطة تقييم عمودية مصغرة -->
+    <rect x="119" y="180" width="7" height="15" rx="3" fill="#16a34a"/>
+    <rect x="129" y="180" width="7" height="15" rx="3" fill="#2563eb"/>
+    <rect x="139" y="180" width="7" height="15" rx="3" fill="#93c5fd"/>
+    <rect x="149" y="180" width="7" height="15" rx="3" fill="#cbd5e1"/>
+
+    <!-- فقاعة الحوار (رمز التحدث + كتاب مفتوح) -->
+    <g transform="translate(116, 100)">
+      <rect x="0" y="0" width="52" height="29" rx="11" fill="#ffffff"/>
+      <polygon points="10,27 16,35 23,27" fill="#ffffff"/>
+      <!-- رمز التحدث -->
+      <circle cx="14" cy="12" r="5" fill="#475569"/>
+      <path d="M11 16 C11 19 15 21 18 21 L18 16 Z" fill="#475569"/>
+      <path d="M21 11 L24 9.5 M21.5 14 L25 14 M21 17 L24 18.5" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- كتاب مفتوح -->
+      <rect x="28" y="8" width="9" height="12" rx="1.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+      <rect x="37" y="8" width="9" height="12" rx="1.5" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+      <line x1="30.5" y1="11.5" x2="34.5" y2="11.5" stroke="#64748b" stroke-width="1.2"/>
+      <line x1="30.5" y1="14.5" x2="34.5" y2="14.5" stroke="#64748b" stroke-width="1.2"/>
+      <line x1="39.5" y1="11.5" x2="43.5" y2="11.5" stroke="#64748b" stroke-width="1.2"/>
+      <line x1="39.5" y1="14.5" x2="43.5" y2="14.5" stroke="#64748b" stroke-width="1.2"/>
+    </g>
+
+    <!-- قلم/شريط ذهبي مائل خلف كتف الأستاذ -->
+    <path d="M214 196 L236 174 L242 184 L222 206 Z" fill="url(#goldGrad)"/>
+
+    <!-- شخصية الأستاذ الكرتونية الودودة -->
+    <g>
+      <!-- الذراع اليسرى المشيرة نحو اللوحة -->
+      <path d="M168 206 L142 200 L124 184" fill="none" stroke="url(#sweaterGrad)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- اليد والإصبع المشير -->
+      <circle cx="118" cy="180" r="9.5" fill="url(#skinGrad)"/>
+      <path d="M114 175 L104 167" stroke="#f7bfa0" stroke-width="4.5" stroke-linecap="round"/>
+
+      <!-- الجذع والكنزة الزرقاء الرمادية -->
+      <path d="M162 202 C162 186 218 186 222 206 L234 256 L160 256 Z" fill="url(#sweaterGrad)"/>
+      <!-- البنطال السفلي -->
+      <rect x="164" y="244" width="56" height="16" rx="4" fill="#334155"/>
+
+      <!-- ياقة القميص الأزرق الفاتح -->
+      <polygon points="178,187 192,205 190,187" fill="#dbeafe"/>
+      <polygon points="206,187 192,205 194,187" fill="#bfdbfe"/>
+      <path d="M180 184 L192 203 L204 184" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linejoin="round"/>
+
+      <!-- الرقبة -->
+      <rect x="184" y="172" width="16" height="16" rx="6" fill="#f3b28e"/>
+
+      <!-- الأذنان -->
+      <circle cx="158" cy="150" r="8.5" fill="url(#skinGrad)"/>
+      <circle cx="226" cy="150" r="8.5" fill="url(#skinGrad)"/>
+
+      <!-- الوجه -->
+      <rect x="160" y="116" width="64" height="66" rx="28" fill="url(#skinGrad)"/>
+      <!-- خدان ورديان -->
+      <ellipse cx="171" cy="158" rx="6" ry="3.8" fill="#f43f5e" opacity="0.24"/>
+      <ellipse cx="213" cy="158" rx="6" ry="3.8" fill="#f43f5e" opacity="0.24"/>
+
+      <!-- الشعر البني -->
+      <path d="M158 140 C156 108 176 96 202 98 C222 100 232 114 227 142 C222 128 214 122 198 122 C182 122 169 124 162 138 Z" fill="url(#hairGrad)"/>
+      <path d="M168 112 C180 103 204 103 216 112" fill="none" stroke="#9a6443" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+
+      <!-- النظارات والعينان -->
+      <rect x="165" y="138" width="24" height="18" rx="7" fill="#ffffff" fill-opacity="0.32" stroke="#1e293b" stroke-width="3.2"/>
+      <rect x="195" y="138" width="24" height="18" rx="7" fill="#ffffff" fill-opacity="0.32" stroke="#1e293b" stroke-width="3.2"/>
+      <line x1="189" y1="146" x2="195" y2="146" stroke="#1e293b" stroke-width="3.2"/>
+      <circle cx="177" cy="147" r="3.6" fill="#1e293b"/>
+      <circle cx="207" cy="147" r="3.6" fill="#1e293b"/>
+      <circle cx="178.3" cy="145.6" r="1.2" fill="#ffffff"/>
+      <circle cx="208.3" cy="145.6" r="1.2" fill="#ffffff"/>
+
+      <!-- الحاجبان والأنف والابتسامة -->
+      <path d="M170 132 Q177 129 184 132" fill="none" stroke="#4e2e1d" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M200 132 Q207 129 214 132" fill="none" stroke="#4e2e1d" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M192 151 Q194 155 191 157" fill="none" stroke="#d98a64" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M182 162 Q192 172 202 162 Z" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
